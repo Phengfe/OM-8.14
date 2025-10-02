@@ -1,0 +1,13 @@
+/* เพิ่มสไตล์สำหรับ modal ที่ซ่อนอยู่ */
+.modal-hidden {
+  display: none;
+}
+
+.stock-warning-icon {
+    display: inline-block;
+    vertical-align: middle;
+    margin-left: 0.5rem;
+    color: #f59e0b; /* Tailwind amber-500 */
+    width: 1.25rem;
+    height: 1.25rem;
+}
